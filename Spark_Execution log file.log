@@ -1,0 +1,23 @@
+2026-12-07 06:49:32,951 - INFO - ========== SPARK ACTIVITY 3 ==========
+2026-12-07 06:49:32,951 - INFO - Spark SQL Integration with External Sources
+2026-12-07 06:49:32,952 - INFO - Spark Version: 4.0.5
+2026-12-07 06:49:32,954 - INFO - Application ID: local-1796624787317
+2026-12-07 06:49:32,954 - INFO - ========== DATA PROCESSING ==========
+2026-12-07 06:49:32,954 - INFO - Rows before cleaning: 32561
+2026-12-07 06:49:32,954 - INFO - Rows after cleaning: 30694
+2026-12-07 06:49:32,954 - INFO - ========== SQL QUERIES ==========
+2026-12-07 06:49:32,955 - INFO - SQL Join query executed
+2026-12-07 06:49:32,955 - INFO - Window function executed
+2026-12-07 06:49:32,955 - INFO - CTE query executed
+2026-12-07 06:49:32,955 - INFO - Subquery executed
+2026-12-07 06:49:32,955 - INFO - EXPLAIN plan reviewed
+2026-12-07 06:49:32,955 - INFO - ========== PERFORMANCE ==========
+2026-12-07 06:49:32,955 - INFO - Normal Join Rows: 30694
+2026-12-07 06:49:32,955 - INFO - Normal Join Time: 3.9329 seconds
+2026-12-07 06:49:32,955 - INFO - Broadcast Join Rows: 30694
+2026-12-07 06:49:32,955 - INFO - Broadcast Join Time: 1.9451 seconds
+2026-12-07 06:49:32,955 - INFO - ========== OUTPUT STORAGE ==========
+2026-12-07 06:49:32,955 - INFO - Output Format: Parquet
+2026-12-07 06:49:32,955 - INFO - Output Path: /content/adult_activity3_parquet
+2026-12-07 06:49:33,488 - INFO - Saved Rows: 30694
+2026-12-07 06:49:33,488 - INFO - Spark Activity 3 completed successfully
